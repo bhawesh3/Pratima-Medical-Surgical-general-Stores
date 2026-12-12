@@ -63,6 +63,11 @@ footer{background:var(--g9);color:#9ab2c2;font-size:13px;padding:40px 0}footer b
 .gal{grid-template-columns:1fr}.gal .ph{height:480px}@media(max-width:860px){.gal .ph{height:260px}}
 .stage{position:relative;height:460px}.shop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:230px 230px 24px 24px;border:8px solid #ffffff14}.art{width:100%;height:100%;stroke:none}@media(max-width:860px){.stage{height:340px}}
 .stage{height:auto;aspect-ratio:1/1;width:100%;max-width:480px;margin-inline:auto}.shop{border-radius:20px}.vis{width:100%;max-width:480px;justify-self:center}@media(max-width:860px){.stage{height:auto}}
+.result{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}.result[hidden]{display:none}.result p{flex-basis:100%;font-weight:700}.result .btn.line{color:var(--g8)}
+.hero{background:linear-gradient(180deg,#e8f4fb,#ffffff);color:var(--ink);padding:64px 0 110px}.hero p{color:var(--mut)}h1 em{color:#1578a0}.tag{background:#fff;color:#1578a0;border-color:#bfdbe8}.hero .btn.gold{background:var(--g8);border-color:var(--g8);color:#fff}.hero .btn.line{color:var(--g8)}.rate,.rate b{color:var(--ink)}.rate span{color:#e0a020}
+.shop{border:10px solid #fff;box-shadow:0 24px 60px #0b3a5b2e}.float{box-shadow:0 14px 34px #0b3a5b26}.box{border-top:5px solid #1578a0}
+.head{text-align:center;margin-inline:auto}.card{text-align:center;border-radius:28px}.card .ic{margin-inline:auto;border-radius:50%;width:66px;height:66px;background:#e8f4fb;color:#1578a0}
+.cream{background:#eef7fb}.dark{background:var(--g8)}
 </style>
 </head>
 <body>
@@ -85,8 +90,8 @@ footer{background:var(--g9);color:#9ab2c2;font-size:13px;padding:40px 0}footer b
 <circle cx="318" cy="112" r="34" fill="#f0bd6a"/><path d="M296 112h44" stroke="#c77f1e" stroke-width="5" fill="none"/><circle cx="84" cy="108" r="20" fill="#7fd1d6"/></svg><img class="shop" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q8gxTkl2OpLtnW9-MM9A459He5xfrPR0SQwvZnwNcfXnl7Iar3CrTheumNRYMAI7IdsV2XG4Y-j_oNgRe-CpHPDAs_On2cIn9Ft453d51uHueIhAQ6hnZUxtY1ZmezlT23dX81Rw=s1200-w1200-h900-rw" referrerpolicy="no-referrer" alt="Pratima Medical Surgical and General Stores, Ravindrapuri" onerror="this.remove()"></div><div class="float"><b>Open all 7 days</b>8 AM to 11 PM</div></div>
 </div></section>
 <div class="w find" id="find"><form class="box" id="form"><h2>Looking for a medicine?</h2>
-<div class="row"><input id="q" required aria-label="Medicine name and strength" placeholder="Medicine name and strength, e.g. Paracetamol 500"><button class="btn">Ask on WhatsApp</button></div>
-<div class="chips">Examples:<button type="button">Paracetamol 500</button><button type="button">ORS</button><button type="button">Crepe bandage</button><span>Availability is confirmed by the store.</span></div></form></div>
+<div class="row"><input id="q" required aria-label="Medicine name and strength" placeholder="Medicine name and strength, e.g. Paracetamol 500"><button class="btn">Check availability</button></div>
+<div class="chips">Examples:<button type="button">Paracetamol 500</button><button type="button">ORS</button><button type="button">Crepe bandage</button><span>Availability is confirmed by the store.</span></div><div id="result" class="result" hidden aria-live="polite"></div></form></div>
 <section class="s" id="services"><div class="w"><div class="head reveal"><h2>Medical, surgical and general, in one place</h2><p>Call or message to check an item before you come.</p></div><div class="grid"><article class="card reveal"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z"/></svg></span><h3>Medicines</h3><p>Bring your prescription and our staff will help you with your medicines.</p></article><article class="card reveal"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 8 0V3M10 13v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></svg></span><h3>Surgical items</h3><p>Ask for the surgical supplies your doctor has advised.</p></article><article class="card reveal"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg></span><h3>General store items</h3><p>Everyday essentials available at the same counter.</p></article></div></div></section>
 <section class="s cream" id="store"><div class="w"><div class="head reveal"><h2>Why visit us</h2></div><div class="grid"><article class="card reveal"><h3>Long hours</h3><p>Open 8 AM to 11 PM, all seven days.</p></article><article class="card reveal"><h3>Highly rated</h3><p>5.0 stars from 13 reviews on Google.</p></article><article class="card reveal"><h3>Easy to reach</h3><p>1/3 Ravindrapuri Extension, Plot No. 13, Assi.</p></article></div></div></section>
 <section class="s dark"><div class="w"><div class="head reveal"><h2>Order without the guesswork</h2><p>Check before you travel.</p></div><div class="steps">
@@ -103,4 +108,23 @@ footer{background:var(--g9);color:#9ab2c2;font-size:13px;padding:40px 0}footer b
 <footer><div class="w"><b>Pratima Medical Surgical &amp; General Stores</b><p>1/3 Ravindrapuri Extension, Plot No. 13, Assi, Varanasi 221005</p><p>Information on this site is general and is not medical advice. Please consult a qualified doctor before taking any medicine.</p><p>Demo website preview, pending approval by the store.</p></div></footer>
 <div class="bar"><a href="tel:+918849950427">Call</a><a class="p" href="https://wa.me/918849950427?text=Hello%20Pratima%20Medical%20Stores%2C%20I%20have%20an%20enquiry.">WhatsApp</a><a href="https://maps.google.com/maps?cid=3321641808440820190">Directions</a></div>
 <script>
-document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();var v=document.getElementById('q').value.trim();if(v)window.open('https://wa.me/918849950427?text=Hello%20Pratima%20Medical%20Stores%2C%20I%20have%20an%20enquiry.
+(function(){
+var f=document.getElementById('form'),q=document.getElementById('q'),out=document.getElementById('result');
+function show(){
+ var v=q.value.trim();if(!v){q.focus();return}
+ var url='https://wa.me/918849950427?text='+encodeURIComponent('Hello Pratima Medical Stores, I am looking for: '+v+'. Please confirm availability and price.');
+ out.innerHTML='';var t=document.createElement('p');t.textContent='Ask the store about "'+v+'"';
+ var a=document.createElement('a');a.className='btn';a.href=url;a.target='_blank';a.rel='noopener';a.textContent='Send on WhatsApp';
+ var c=document.createElement('a');c.className='btn line';c.href='tel:+918849950427';c.textContent='Call to check';
+ out.append(t,a,c);out.hidden=false;
+}
+f.addEventListener('submit',function(e){e.preventDefault();show()});
+document.querySelectorAll('.chips button').forEach(function(b){b.type='button';b.addEventListener('click',function(){q.value=b.textContent;show()})});
+var n=new Date(Date.now()+19800000),m=n.getUTCHours()*60+n.getUTCMinutes(),sun=n.getUTCDay()===0,close=sun?1380:1380,on=m>=480&&m<close;
+document.getElementById('dot').className='dot'+(on?' on':'');
+document.getElementById('status').textContent=on?'Open now · till '+(sun?'11 PM':'11 PM'):'Closed now · opens 8 AM';
+if('IntersectionObserver' in window){document.documentElement.classList.add('js');var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}})});document.querySelectorAll('.reveal').forEach(function(el){o.observe(el)})}
+})();
+</script>
+</body>
+</html>
